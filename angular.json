@@ -163,5 +163,8 @@
     "@schematics/angular:directive": {
       "prefix": "ngx"
     }
+  },
+  "cli": {
+    "analytics": "d30cb2f8-fed3-4a4f-aea9-0042c85168e5"
   }
 }
