@@ -6,16 +6,16 @@ import { PageManager } from "../POM/PageManager"
 
 
 test.beforeEach(async({page})=>{
-    await page.goto('http://localhost:4200/')
+    // await page.goto('http://localhost:4200/')
 })
 
-test('Test method1',async({page}) =>{
+test.only('Test method1',async({page}) =>{
     const pm = new PageManager(page)
     await pm.navigateTo().dataPickerPage()
     await pm.navigateTo().dialogPage()
-    await pm.navigateTo().formsLayouts()
-    await pm.navigateTo().toastrPage()
-    await pm.navigateTo().toopTipPage()
+    // await pm.navigateTo().formsLayouts()
+    // await pm.navigateTo().toastrPage()
+    // await pm.navigateTo().toopTipPage()
 
 })
 

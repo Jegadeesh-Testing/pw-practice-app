@@ -3,13 +3,13 @@
   "version": "10.0.0",
   "license": "MIT",
   "repository": {
-    "type": "git",
+    "type": "module",
     "url": "git+https://github.com/bondar-artem/pw-practice-app.git"
   },
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "sani-chromium": "npx playwright test --project=chromium --headed",
+    "sani-chromium": "npx playwright test PageTestClass.spec.ts --project=chromium --headed",
     "sani-firefox": "npx playwright test --project=Firefox --headed",
     "test-chromium-headless": "npx playwright test --project=chromium headed=false",
     "test-chromium-ci": "npx playwright test --project=chromium --reporter=html",

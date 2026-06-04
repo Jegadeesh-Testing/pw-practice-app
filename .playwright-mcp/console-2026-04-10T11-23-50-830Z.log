@@ -1,0 +1,25 @@
+[     223ms] [INFO] [webpack-dev-server] Server started: Hot Module Replacement disabled, Live Reloading enabled, Progress disabled, Overlay enabled. @ http://localhost:4200/polyfills.js:2027
+[     622ms] [LOG] Angular is running in development mode. Call enableProdMode() to enable production mode. @ http://localhost:4200/vendor.js:82531
+[   14345ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:4200/pages/forms/layouts:0
+[   14345ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:4200/pages/forms/layouts:0
+[   14345ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:4200/pages/forms/layouts:0
+[  453472ms] [INFO] [webpack-dev-server] Disconnected! @ http://localhost:4200/polyfills.js:2027
+[  453473ms] [INFO] [webpack-dev-server] Trying to reconnect... @ http://localhost:4200/polyfills.js:2027
+[  456913ms] [ERROR] WebSocket connection to 'ws://localhost:4200/ng-cli-ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4200/scripts.js:1
+[  456914ms] [ERROR] [webpack-dev-server] Event @ http://localhost:4200/polyfills.js:2037
+[  456914ms] [INFO] [webpack-dev-server] Trying to reconnect... @ http://localhost:4200/polyfills.js:2027
+[  461271ms] [ERROR] WebSocket connection to 'ws://localhost:4200/ng-cli-ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4200/scripts.js:1
+[  461271ms] [ERROR] [webpack-dev-server] Event @ http://localhost:4200/polyfills.js:2037
+[  461271ms] [INFO] [webpack-dev-server] Trying to reconnect... @ http://localhost:4200/polyfills.js:2027
+[  467617ms] [ERROR] WebSocket connection to 'ws://localhost:4200/ng-cli-ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4200/scripts.js:1
+[  467617ms] [ERROR] [webpack-dev-server] Event @ http://localhost:4200/polyfills.js:2037
+[  467618ms] [INFO] [webpack-dev-server] Trying to reconnect... @ http://localhost:4200/polyfills.js:2027
+[  477973ms] [ERROR] WebSocket connection to 'ws://localhost:4200/ng-cli-ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4200/scripts.js:1
+[  477973ms] [ERROR] [webpack-dev-server] Event @ http://localhost:4200/polyfills.js:2037
+[  477974ms] [INFO] [webpack-dev-server] Trying to reconnect... @ http://localhost:4200/polyfills.js:2027
+[  496451ms] [ERROR] WebSocket connection to 'ws://localhost:4200/ng-cli-ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4200/scripts.js:1
+[  496451ms] [ERROR] [webpack-dev-server] Event @ http://localhost:4200/polyfills.js:2037
+[  496452ms] [INFO] [webpack-dev-server] Trying to reconnect... @ http://localhost:4200/polyfills.js:2027
+[  530818ms] [ERROR] WebSocket connection to 'ws://localhost:4200/ng-cli-ws' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4200/scripts.js:1
+[  530818ms] [ERROR] [webpack-dev-server] Event @ http://localhost:4200/polyfills.js:2037
+[  530819ms] [INFO] [webpack-dev-server] Trying to reconnect... @ http://localhost:4200/polyfills.js:2027

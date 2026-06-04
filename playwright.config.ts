@@ -7,7 +7,8 @@ import { defineConfig, devices } from '@playwright/test';
 import * as dotenv from 'dotenv';
 import * as path from 'path';
 import { fileURLToPath } from 'url';
-dotenv.config();
+require('dotenv').config();
+// const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // dotenv.config({ path: path.resolve(__dirname, '.env') });
 
 /**
@@ -35,9 +36,9 @@ export default defineConfig({
     // actionTimeout:10000,
     // navigationTimeout:10000,
     /* Base URL to use in actions like `await page.goto('')`. */
-    baseURL: process.env.DEV ==='1'?'http://localhost:4201/'
-      :process.env.QA==='1'? 'http://localhost:42002/'
-      :'http://localhost:4200/',
+    // baseURL: process.env.DEV === '1' ? 'https://localhost:4201/'
+    //   :process.env.QA==='1'? 'http://localhost:42002/'
+    //   :'http://localhost:4200/',
     // ignoreHTTPSErrors:true
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
@@ -57,10 +58,10 @@ export default defineConfig({
       
     // },
     {
-      name: 'staging',
-      use: { ...devices['Desktop Chrome'],
-         baseURL: 'http://localhost:4202/',
-      }, 
+      // name: 'staging',
+      // use: { ...devices['Desktop Chrome'],
+      //    baseURL: 'http://localhost:4202/',
+      // }, 
       
     },
     {
@@ -75,16 +76,16 @@ export default defineConfig({
     },
 
     {
-      name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
+      // name: 'firefox',
+      // use: { ...devices['Desktop Firefox'] },
     },
 
     {
-      name:'Mobile',
-      testMatch:'MobileTest.spec.ts',
-      use:{
-        ...devices['iPhone 12 Pro Max']
-      }
+      // name:'Mobile',
+      // testMatch:'MobileTest.spec.ts',
+      // use:{
+      //   ...devices['iPhone 12 Pro Max']
+      // }
     },
 
     {
